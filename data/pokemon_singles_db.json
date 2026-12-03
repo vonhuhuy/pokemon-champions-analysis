@@ -391,7 +391,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -1609,7 +1609,7 @@
         "name": "Hard Press",
         "type": "Steel",
         "category": "Physical",
-        "power": 1,
+        "power": 100,
         "accuracy": 100,
         "pp": 12
       },
@@ -1722,7 +1722,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -2415,7 +2415,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -2447,7 +2447,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -2997,7 +2997,7 @@
         "name": "Hard Press",
         "type": "Steel",
         "category": "Physical",
-        "power": 1,
+        "power": 100,
         "accuracy": 100,
         "pp": 12
       },
@@ -3046,7 +3046,7 @@
         "type": "Steel",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -3110,7 +3110,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -4525,7 +4525,7 @@
         "type": "Steel",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -4637,7 +4637,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -4669,7 +4669,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -5435,7 +5435,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -5539,7 +5539,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -6165,7 +6165,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -6237,7 +6237,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -8023,7 +8023,7 @@
         "type": "Steel",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -8638,7 +8638,7 @@
         "type": "Steel",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -8742,7 +8742,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -8790,7 +8790,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -9508,7 +9508,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -9596,7 +9596,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -10137,7 +10137,7 @@
         "type": "Ice",
         "category": "Special",
         "power": 60,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 12
       },
       {
@@ -10741,7 +10741,7 @@
         "name": "Hard Press",
         "type": "Steel",
         "category": "Physical",
-        "power": 1,
+        "power": 100,
         "accuracy": 100,
         "pp": 12
       },
@@ -10910,7 +10910,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -11691,7 +11691,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -13585,7 +13585,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -16057,7 +16057,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -16747,7 +16747,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -19106,7 +19106,7 @@
         "type": "Steel",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -19870,7 +19870,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -20510,7 +20510,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -20526,7 +20526,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -21860,7 +21860,7 @@
         "name": "Hard Press",
         "type": "Steel",
         "category": "Physical",
-        "power": 1,
+        "power": 100,
         "accuracy": 100,
         "pp": 12
       },
@@ -22053,7 +22053,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -22093,7 +22093,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -22745,7 +22745,7 @@
         "name": "Hard Press",
         "type": "Steel",
         "category": "Physical",
-        "power": 1,
+        "power": 100,
         "accuracy": 100,
         "pp": 12
       },
@@ -22970,7 +22970,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -23018,7 +23018,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -24392,7 +24392,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -24402,6 +24402,14 @@
         "power": 60,
         "accuracy": 95,
         "pp": 16
+      },
+      {
+        "name": "Roost",
+        "type": "Flying",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 101,
+        "pp": 8
       },
       {
         "name": "Round",
@@ -24432,7 +24440,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -24480,7 +24488,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -27365,7 +27373,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -30478,6 +30486,14 @@
         "pp": 8
       },
       {
+        "name": "Psych Up",
+        "type": "Normal",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 101,
+        "pp": 12
+      },
+      {
         "name": "Psychic",
         "type": "Psychic",
         "category": "Special",
@@ -31288,7 +31304,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -32098,7 +32114,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -36185,7 +36201,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -37395,7 +37411,7 @@
         "type": "Steel",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -37459,7 +37475,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -39470,7 +39486,7 @@
         "name": "Hard Press",
         "type": "Steel",
         "category": "Physical",
-        "power": 1,
+        "power": 100,
         "accuracy": 100,
         "pp": 12
       },
@@ -39623,7 +39639,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -39655,7 +39671,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -40403,6 +40419,14 @@
         "pp": 8
       },
       {
+        "name": "Psych Up",
+        "type": "Normal",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 101,
+        "pp": 12
+      },
+      {
         "name": "Psychic Fangs",
         "type": "Psychic",
         "category": "Physical",
@@ -40431,7 +40455,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -41262,7 +41286,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -49000,7 +49024,7 @@
         "name": "Hard Press",
         "type": "Steel",
         "category": "Physical",
-        "power": 1,
+        "power": 100,
         "accuracy": 100,
         "pp": 12
       },
@@ -49177,7 +49201,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -53522,6 +53546,14 @@
         "pp": 8
       },
       {
+        "name": "Psych Up",
+        "type": "Normal",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 101,
+        "pp": 12
+      },
+      {
         "name": "Rage Fist",
         "type": "Ghost",
         "category": "Physical",
@@ -53558,7 +53590,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -53582,7 +53614,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -56023,7 +56055,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -57855,7 +57887,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -58601,7 +58633,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -59133,7 +59165,7 @@
         "type": "Ice",
         "category": "Special",
         "power": 60,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 12
       },
       {
@@ -60026,7 +60058,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -60074,7 +60106,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -61883,7 +61915,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -61907,7 +61939,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -66604,7 +66636,7 @@
         "name": "Hard Press",
         "type": "Steel",
         "category": "Physical",
-        "power": 1,
+        "power": 100,
         "accuracy": 100,
         "pp": 12
       },
@@ -66653,7 +66685,7 @@
         "type": "Steel",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -66709,7 +66741,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -66725,7 +66757,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -68080,7 +68112,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -68112,7 +68144,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -69500,6 +69532,14 @@
         "category": "Special",
         "power": 90,
         "accuracy": 85,
+        "pp": 12
+      },
+      {
+        "name": "Play Rough",
+        "type": "Fairy",
+        "category": "Physical",
+        "power": 90,
+        "accuracy": 90,
         "pp": 12
       },
       {
@@ -77312,6 +77352,14 @@
         "pp": 8
       },
       {
+        "name": "Psych Up",
+        "type": "Normal",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 101,
+        "pp": 12
+      },
+      {
         "name": "Rain Dance",
         "type": "Water",
         "category": "Status",
@@ -77412,7 +77460,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -78589,7 +78637,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -78645,7 +78693,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -78709,7 +78757,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -80736,7 +80784,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -81905,7 +81953,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -82625,7 +82673,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -87381,7 +87429,7 @@
         "name": "Hard Press",
         "type": "Steel",
         "category": "Physical",
-        "power": 1,
+        "power": 100,
         "accuracy": 100,
         "pp": 12
       },
@@ -87518,7 +87566,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -88275,7 +88323,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -88331,7 +88379,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -90303,7 +90351,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -90994,7 +91042,7 @@
         "name": "Hard Press",
         "type": "Steel",
         "category": "Physical",
-        "power": 1,
+        "power": 100,
         "accuracy": 100,
         "pp": 12
       },
@@ -91155,7 +91203,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -91197,6 +91245,14 @@
         "power": 70,
         "accuracy": 100,
         "pp": 12
+      },
+      {
+        "name": "Slack Off",
+        "type": "Normal",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 101,
+        "pp": 8
       },
       {
         "name": "Sleep Talk",
@@ -93170,7 +93226,7 @@
         "name": "Hard Press",
         "type": "Steel",
         "category": "Physical",
-        "power": 1,
+        "power": 100,
         "accuracy": 100,
         "pp": 12
       },
@@ -96354,7 +96410,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -97200,7 +97256,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -98778,7 +98834,7 @@
         "type": "Steel",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -98858,7 +98914,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -98906,7 +98962,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -102367,7 +102423,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -102447,7 +102503,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -103731,7 +103787,7 @@
         "type": "Steel",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -103749,6 +103805,14 @@
         "power": 25,
         "accuracy": 95,
         "pp": 20
+      },
+      {
+        "name": "Play Rough",
+        "type": "Fairy",
+        "category": "Physical",
+        "power": 90,
+        "accuracy": 90,
+        "pp": 12
       },
       {
         "name": "Protect",
@@ -104560,7 +104624,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -105354,7 +105418,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -107441,7 +107505,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -108679,7 +108743,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -109445,7 +109509,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -110363,7 +110427,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -110935,7 +110999,7 @@
         "type": "Steel",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -111665,7 +111729,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -112150,7 +112214,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -113376,7 +113440,7 @@
         "type": "Steel",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -113488,7 +113552,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -123806,6 +123870,14 @@
         "pp": 8
       },
       {
+        "name": "Psych Up",
+        "type": "Normal",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 101,
+        "pp": 12
+      },
+      {
         "name": "Rain Dance",
         "type": "Water",
         "category": "Status",
@@ -123826,7 +123898,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -123914,7 +123986,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -124403,7 +124475,7 @@
         "name": "Hard Press",
         "type": "Steel",
         "category": "Physical",
-        "power": 1,
+        "power": 100,
         "accuracy": 100,
         "pp": 12
       },
@@ -124556,7 +124628,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -128095,7 +128167,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -128728,7 +128800,7 @@
         "name": "Hard Press",
         "type": "Steel",
         "category": "Physical",
-        "power": 1,
+        "power": 100,
         "accuracy": 100,
         "pp": 12
       },
@@ -128897,7 +128969,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -129623,7 +129695,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -131042,6 +131114,14 @@
         "power": 0,
         "accuracy": 101,
         "pp": 8
+      },
+      {
+        "name": "Psych Up",
+        "type": "Normal",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 101,
+        "pp": 12
       },
       {
         "name": "Psychic",
@@ -134537,7 +134617,7 @@
         "name": "Hard Press",
         "type": "Steel",
         "category": "Physical",
-        "power": 1,
+        "power": 100,
         "accuracy": 100,
         "pp": 12
       },
@@ -134762,7 +134842,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -141269,7 +141349,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -145113,7 +145193,7 @@
         "type": "Ice",
         "category": "Special",
         "power": 60,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 12
       },
       {
@@ -145136,7 +145216,7 @@
         "name": "Hard Press",
         "type": "Steel",
         "category": "Physical",
-        "power": 1,
+        "power": 100,
         "accuracy": 100,
         "pp": 12
       },
@@ -145305,7 +145385,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -150334,7 +150414,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -161651,6 +161731,14 @@
         "power": 0,
         "accuracy": 101,
         "pp": 8
+      },
+      {
+        "name": "Psych Up",
+        "type": "Normal",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 101,
+        "pp": 12
       },
       {
         "name": "Psychic",
@@ -175395,7 +175483,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
