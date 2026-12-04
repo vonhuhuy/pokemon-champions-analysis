@@ -23569,7 +23569,7 @@
         "type": "Steel",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -23649,7 +23649,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -23673,7 +23673,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -46937,7 +46937,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -75076,7 +75076,7 @@
         "type": "Steel",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -75164,7 +75164,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -75212,7 +75212,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -77919,7 +77919,7 @@
         "type": "Steel",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -77967,7 +77967,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -84065,7 +84065,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -92559,6 +92559,14 @@
         "power": 0,
         "accuracy": 101,
         "pp": 8
+      },
+      {
+        "name": "Psych Up",
+        "type": "Normal",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 101,
+        "pp": 12
       },
       {
         "name": "Psychic",
@@ -108152,6 +108160,14 @@
         "pp": 8
       },
       {
+        "name": "Roost",
+        "type": "Flying",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 101,
+        "pp": 8
+      },
+      {
         "name": "Round",
         "type": "Normal",
         "category": "Special",
@@ -108164,7 +108180,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -112836,7 +112852,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -112892,7 +112908,7 @@
         "type": "Steel",
         "category": "Physical",
         "power": 70,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -114326,7 +114342,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -123277,6 +123293,14 @@
         "power": 0,
         "accuracy": 101,
         "pp": 12
+      },
+      {
+        "name": "Tailwind",
+        "type": "Flying",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 101,
+        "pp": 16
       },
       {
         "name": "Taunt",
@@ -137495,7 +137519,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -137535,7 +137559,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
