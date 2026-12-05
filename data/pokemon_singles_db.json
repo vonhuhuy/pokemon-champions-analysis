@@ -3758,7 +3758,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -54612,7 +54612,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -88902,6 +88902,14 @@
         "pp": 8
       },
       {
+        "name": "Psych Up",
+        "type": "Normal",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 101,
+        "pp": 12
+      },
+      {
         "name": "Psychic",
         "type": "Psychic",
         "category": "Special",
@@ -89395,7 +89403,7 @@
         "type": "Ice",
         "category": "Special",
         "power": 60,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 12
       },
       {
@@ -94803,7 +94811,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -101095,7 +101103,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -101135,7 +101143,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -103219,7 +103227,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -106808,7 +106816,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -106864,7 +106872,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -115592,6 +115600,14 @@
         "pp": 8
       },
       {
+        "name": "Psych Up",
+        "type": "Normal",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 101,
+        "pp": 12
+      },
+      {
         "name": "Psychic",
         "type": "Psychic",
         "category": "Special",
@@ -116357,7 +116373,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -120001,7 +120017,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -147697,6 +147713,14 @@
         "pp": 8
       },
       {
+        "name": "Psych Up",
+        "type": "Normal",
+        "category": "Status",
+        "power": 0,
+        "accuracy": 101,
+        "pp": 12
+      },
+      {
         "name": "Psychic Fangs",
         "type": "Psychic",
         "category": "Physical",
@@ -147749,7 +147773,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
