@@ -152713,6 +152713,14 @@
         "pp": 12
       },
       {
+        "name": "Play Rough",
+        "type": "Fairy",
+        "category": "Physical",
+        "power": 90,
+        "accuracy": 90,
+        "pp": 12
+      },
+      {
         "name": "Protect",
         "type": "Normal",
         "category": "Status",
@@ -164869,7 +164877,7 @@
         "type": "Ice",
         "category": "Special",
         "power": 60,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 12
       },
       {
@@ -165165,7 +165173,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -179661,7 +179669,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
@@ -179685,7 +179693,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -191123,7 +191131,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
