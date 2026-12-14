@@ -60282,7 +60282,7 @@
         "type": "Normal",
         "category": "Status",
         "power": 0,
-        "accuracy": 85,
+        "accuracy": 100,
         "pp": 20
       },
       {
@@ -137169,6 +137169,14 @@
         "power": 130,
         "accuracy": 90,
         "pp": 8
+      },
+      {
+        "name": "Play Rough",
+        "type": "Fairy",
+        "category": "Physical",
+        "power": 90,
+        "accuracy": 90,
+        "pp": 12
       },
       {
         "name": "Protect",
