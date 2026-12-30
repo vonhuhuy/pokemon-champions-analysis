@@ -160877,7 +160877,7 @@
         "type": "Ice",
         "category": "Special",
         "power": 60,
-        "accuracy": 90,
+        "accuracy": 100,
         "pp": 12
       },
       {
@@ -161045,7 +161045,7 @@
         "type": "Rock",
         "category": "Physical",
         "power": 75,
-        "accuracy": 90,
+        "accuracy": 95,
         "pp": 12
       },
       {
